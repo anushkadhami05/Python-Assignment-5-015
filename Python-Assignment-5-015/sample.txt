@@ -1,0 +1,5 @@
+Python is a popular programming language.
+It is used for web development, data analysis and automation.
+Learning Python in 2026 is fun!
+Practice makes a programmer perfect.
+Hello World 123

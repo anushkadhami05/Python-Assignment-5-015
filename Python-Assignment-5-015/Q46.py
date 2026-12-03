@@ -1,0 +1,7 @@
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+
+import os
+
+for name in os.listdir("."):
+    print(name)
